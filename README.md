@@ -1,5 +1,7 @@
 # 🍄 The Last of Us — Fan Site
 
+🔗 **No ar:** https://marcos-tlou.vercel.app
+
 Fan site dedicado à franquia **The Last of Us**, desenvolvido com HTML, CSS e JavaScript puro — sem frameworks ou dependências externas além de fontes e ícones.
 
 ---
